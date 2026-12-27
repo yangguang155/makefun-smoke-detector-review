@@ -1,5 +1,8 @@
 """Write the one-line smoke detector restaurant review to the output directory."""
 
+# The entry below is a single-line restaurant review told by the kitchen
+# smoke detector, kept to exactly 177 characters including punctuation.
+
 import os
 
 ENTRY = (
@@ -10,6 +13,7 @@ ENTRY = (
 
 
 def main():
+    # Validation: entry.txt holds one line only, with no trailing newline.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:

@@ -14,3 +14,9 @@ About homepage = https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-r
 
 Run `python3 main.py`; it writes the review to `entry.txt` inside
 `$MAKEFUN_OUTPUT_DIR` (default `/output`), one line, no trailing newline.
+
+## Notes
+
+The entry is a single line of exactly 177 characters: a one-star
+restaurant review from the smoke detector on duty for a 2:14 a.m.
+instant-noodle incident, with management (itself) responding at once.
